@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { width: 280px; margin: 0; padding: 16px; font: 13px/1.5 system-ui, -apple-system, sans-serif; color: #0f172a; }
+      h1 { font-size: 15px; margin: 0 0 8px; }
+      p { margin: 0 0 12px; color: #64748b; }
+      label { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 12px; }
+      button { font: inherit; border: 1px solid #e5e7eb; background: #fff; border-radius: 6px; padding: 5px 12px; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <h1>Form Filler</h1>
+    <p id="status">Loading...</p>
+    <label>
+      <input type="checkbox" id="ai" />
+      <span>Ask AI about unusual fields (sends only the field's label and the names of your details)</span>
+    </label>
+    <button id="clear">Remove my details from this browser</button>
+    <script src="popup.js"></script>
+  </body>
+</html>

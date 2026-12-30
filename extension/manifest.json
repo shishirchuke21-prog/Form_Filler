@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Form Filler",
+  "version": "0.1.0",
+  "description": "Suggests your own details when you click into a form field.",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1:8000/*", "http://localhost:8000/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "all_frames": true
+    }
+  ],
+  "action": { "default_popup": "popup.html", "default_title": "Form Filler" }
+}
